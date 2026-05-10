@@ -1,0 +1,35 @@
+[
+  {
+    "victimID": 1,
+    "color": "gray",
+    "status": "No visible damage, not breathing",
+    "timesinceTagging": 2.0,
+    "xLoc": 0.5,
+    "yLoc": 0.3,
+    "ageDemographic": "Teenager (14-18)",
+    "membersonSite": "1/2"
+
+  },
+  {
+    "victimID": 2,
+    "color": "black",
+    "status": "Significant bruising",
+    "timesinceTagging": 6.0,
+    "xLoc": 0.2,
+    "yLoc": 0.6,
+    "ageDemographic": "20+",
+    "membersonSite": "0/2"
+  },
+  {
+    "victimID": 3,
+    "color": "black",
+    "status": "Severe head injury",
+    "timesinceTagging": 20.0,
+    "xLoc": 0.8,
+    "yLoc": 0.5,
+    "ageDemographic": "60+",
+    "membersonSite": "2/2"
+
+  }
+
+]

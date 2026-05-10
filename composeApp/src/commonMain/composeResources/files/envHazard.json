@@ -1,0 +1,23 @@
+[
+  {
+    "hazardID": 1,
+    "hazardType": "Fire",
+    "xLoc": 0.7,
+    "yLoc": 0.6,
+    "color": "red"
+  },
+  {
+    "hazardID": 2,
+    "hazardType": "Chemical Spill",
+    "xLoc": 0.9,
+    "yLoc": 0.2,
+    "color": "green"
+  },
+  {
+    "hazardID": 3,
+    "hazardType": "Sink Hole",
+    "xLoc": 0.3,
+    "yLoc": 0.9,
+    "color": "brown"
+  }
+]

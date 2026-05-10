@@ -1,0 +1,27 @@
+[
+  {
+    "victimID": 1,
+    "color": "white",
+    "status": "No visible damage, not breathing",
+    "timesinceTagging": 2,
+    "location": [7.0, 1.0],
+    "AgeDemographic": "Teenager (14-18)"
+  },
+  {
+    "victimID": 2,
+    "color": "Grey",
+    "status": "Significant brusing",
+    "timesinceTagging": 6,
+    "location": [1.0, 1.0],
+    "AgeDemographic": "20+"
+
+  },
+  {
+    "victimID": 3,
+    "color": "black",
+    "status": "spike through head",
+    "timesinceTagging": 20,
+    "location": [3.0, 2.0],
+    "AgeDemographic": "60+"
+  }
+  ]

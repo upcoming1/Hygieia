@@ -1,0 +1,30 @@
+[
+  {
+    "kitID": 1,
+    "type": "First Aid",
+    "xLoc": 0.2,
+    "yLoc": 0.3,
+    "color": "Red"
+  },
+  {
+    "kitID": 2,
+    "type": "AED",
+    "xLoc": 0.5,
+    "yLoc": 0.5,
+    "color": "Yellow"
+  },
+  {
+    "kitID": 3,
+    "type": "First Aid",
+    "xLoc": 0.8,
+    "yLoc": 0.2,
+    "color": "Red"
+  },
+  {
+    "kitID": 4,
+    "type": "AED",
+    "xLoc": 0.4,
+    "yLoc": 0.8,
+    "color": "Yellow"
+  }
+]
